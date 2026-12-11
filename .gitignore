@@ -1,0 +1,11 @@
+node_modules/
+out/
+release/
+dist/
+*.log
+.DS_Store
+.vscode/
+
+# local study notes
+游戏策划.md
+游戏策划.pdf
